@@ -1,0 +1,16 @@
+{
+  "name": "gladiotech-plugin-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Gladiotech Tek Priz harici eklenti geliştirme kiti",
+  "scripts": {
+    "check": "node ./scripts/check-plugin.mjs",
+    "check:strict": "node ./scripts/check-plugin.mjs --strict",
+    "test": "node --import ./scripts/register-ts.mjs --test plugins/*/*.test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.8.0"
+  }
+}
